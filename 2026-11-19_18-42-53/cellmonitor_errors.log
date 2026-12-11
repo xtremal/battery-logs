@@ -2,3 +2,4 @@
 2026-11-25T01:00:46+02:00 CELL_PAGE_ERROR Unable to connect to the remote server
 2026-11-25T01:00:52+02:00 MAIN_PAGE_ERROR Unable to connect to the remote server
 2026-11-25T18:17:25+02:00 UPLOAD_ERROR The remote server returned an error: (500) Internal Server Error.
+2026-12-11T19:47:27+02:00 UPLOAD_ERROR The underlying connection was closed: A connection that was expected to be kept alive was closed by the server.
