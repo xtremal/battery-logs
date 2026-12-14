@@ -1,13 +1,13 @@
 Battery log summary
 Folder:            C:\Users\Todor\Downloads\Archive 2\battery-logs\2026-11-19_18-42-53
 Started:           2026-11-19 18:42:53
-Last sample:       2026-12-14 17:17:36
-Samples:           215173 ok, 2 failed
-Time measured:     598:31:50  (not measured, gaps: 00:00:00)
+Last sample:       2026-12-14 18:17:56
+Samples:           215534 ok, 2 failed
+Time measured:     599:32:09  (not measured, gaps: 00:00:00)
 
 Discharged (used): 172.681 kWh   441.45 Ah
 Charged:           152.446 kWh   379.06 Ah
 Net (charged - used): -20.235 kWh
-Average discharge: 289 W   average charge: 255 W
+Average discharge: 288 W   average charge: 254 W
 BMS remaining capacity: 31.7 -> 8.2 kWh (change -23.5 kWh)
 SOC: 97 % -> 25 %
