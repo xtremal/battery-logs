@@ -5,3 +5,4 @@
 2026-12-11T19:47:27+02:00 UPLOAD_ERROR The underlying connection was closed: A connection that was expected to be kept alive was closed by the server.
 2026-12-12T10:57:15+02:00 UPLOAD_ERROR The underlying connection was closed: An unexpected error occurred on a send.
 2026-12-18T18:48:10+02:00 ADVANCED_PAGE_ERROR Unable to read data from the transport connection: The connection was closed.
+2026-12-20T17:50:55+02:00 ADVANCED_PAGE_ERROR The operation has timed out.
