@@ -50,3 +50,6 @@
 2026-12-23T16:11:38+02:00 FILE_LOCKED Cannot write C:\Users\Todor\Downloads\Archive 2\battery-logs\2026-11-19_18-42-53\battery_log.csv, close it in Excel. 40 rows are waiting in memory.
 2026-12-23T16:11:58+02:00 FILE_LOCKED Cannot write C:\Users\Todor\Downloads\Archive 2\battery-logs\2026-11-19_18-42-53\battery_log.csv, close it in Excel. 41 rows are waiting in memory.
 2026-12-23T16:11:58+02:00 FILE_LOCKED Cannot write C:\Users\Todor\Downloads\Archive 2\battery-logs\2026-11-19_18-42-53\battery_log.csv, close it in Excel. 42 rows are waiting in memory.
+2026-12-24T14:09:09+02:00 FILE_LOCKED Cannot write C:\Users\Todor\Downloads\Archive 2\battery-logs\2026-11-19_18-42-53\battery_events.csv, close it in Excel. 1 rows are waiting in memory.
+2026-12-24T14:09:19+02:00 FILE_LOCKED Cannot write C:\Users\Todor\Downloads\Archive 2\battery-logs\2026-11-19_18-42-53\battery_events.csv, close it in Excel. 2 rows are waiting in memory.
+2026-12-24T14:09:29+02:00 FILE_LOCKED Cannot write C:\Users\Todor\Downloads\Archive 2\battery-logs\2026-11-19_18-42-53\battery_events.csv, close it in Excel. 3 rows are waiting in memory.
