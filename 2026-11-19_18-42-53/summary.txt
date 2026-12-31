@@ -1,9 +1,9 @@
 Battery log summary
 Folder:            C:\Users\Todor\Downloads\Archive 2\battery-logs\2026-11-19_18-42-53
 Started:           2026-11-19 18:42:53
-Last sample:       2026-12-31 17:54:41
-Samples:           361276 ok, 2 failed
-Time measured:     1007:04:19  (not measured, gaps: 00:04:31)
+Last sample:       2026-12-31 18:55:01
+Samples:           361637 ok, 2 failed
+Time measured:     1008:04:39  (not measured, gaps: 00:04:31)
 
 Discharged (used): 467.331 kWh   1193.26 Ah
 Charged:           444.351 kWh   1101.66 Ah
